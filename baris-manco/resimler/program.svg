@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+<rect width="600" height="400" fill="#d1c4e9"/>
+<line x1="300" y1="95" x2="230" y2="30" stroke="#4a148c" stroke-width="8" stroke-linecap="round"/>
+<line x1="300" y1="95" x2="370" y2="30" stroke="#4a148c" stroke-width="8" stroke-linecap="round"/>
+<rect x="110" y="90" width="380" height="250" rx="28" fill="#6a1b9a"/>
+<rect x="140" y="120" width="320" height="190" rx="14" fill="#fff59d"/>
+<text x="300" y="235" font-family="Arial, sans-serif" font-size="50" font-weight="bold" text-anchor="middle" fill="#4a148c">7'den 77'ye</text>
+<rect x="190" y="340" width="40" height="25" fill="#4a148c"/>
+<rect x="370" y="340" width="40" height="25" fill="#4a148c"/>
+</svg>

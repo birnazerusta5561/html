@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Armutları Tanıyalım</title>
+
+    <style>
+        /* Genel sayfa ayarları */
+        body {
+            background-color: lightgreen;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            color: #333;
+        }
+
+        /* Sayfa başlığı */
+        header {
+            background-color: green;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        h1 {
+            font-size: 48px;
+            color: white;
+            font-family: Verdana, sans-serif;
+            text-align: center;
+        }
+
+        /* Menü */
+        nav {
+            background-color: khaki;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: darkgreen;
+            font-size: 20px;
+            font-weight: bold;
+            margin: 15px;
+        }
+
+        nav a:hover {
+            color: crimson;
+        }
+
+        /* Ana içerik */
+        main {
+            width: 85%;
+            margin: 25px auto;
+        }
+
+        .giris {
+            background-color: lightyellow;
+            padding: 30px;
+            border-radius: 20px;
+            text-align: center;
+        }
+
+        /* Kartlar */
+        .meyve {
+            background-color: ivory;
+            width: 25%;
+            float: left;
+            margin: 1%;
+            padding: 12px;
+            border: 3px solid olive;
+            border-radius: 20px;
+            text-align: center;
+        }
+
+        .meyve img {
+            width: 100%;
+            height: 200px;
+            border-radius: 15px;
+        }
+
+        .meyve h3 {
+            color: green;
+            font-size: 26px;
+            font-family: Tahoma, sans-serif;
+        }
+
+        .meyve:hover {
+            background-color: honeydew;
+            border-color: gold;
+        }
+
+        /* Alt bilgi */
+        footer {
+            background-color: darkgreen;
+            color: lightyellow;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        #uyari {
+            color: crimson;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        #oneriler {
+            clear: both;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Armutları Tanıyalım</h1>
+        <p>Tatlı, sulu ve sağlıklı bir meyve!</p>
+    </header>
+
+    <nav>
+        <a href="#genel">Armut Hakkında</a>
+        <a href="#turler">Armut Türleri</a>
+        <a href="#oneriler">Tüketim Önerileri</a>
+    </nav>
+
+    <main>
+
+        <section class="giris" id="genel">
+            <h2>Armut Hakkında</h2>
+
+            <p>
+                Armut, ağaçta yetişen lezzetli bir meyvedir.
+                Tatlı, sulu ve besleyicidir.
+                Birçok farklı türü bulunur.
+            </p>
+
+            <p id="uyari">
+                Armut, yıkanıp temiz bir şekilde tüketilmelidir.
+            </p>
+        </section>
+
+        <section id="turler">
+            <h2 style="text-align:center;">Popüler Armut Türleri</h2>
+
+            <article class="meyve">
+                <img src="resimler/deveci.svg" alt="Deveci Armudu">
+
+                <h3>Deveci Armudu</h3>
+
+                <p>
+                    Sert ve gevrek yapılı, tatlı bir armut türüdür. Uzun süre saklanabilir.
+                </p>
+            </article>
+
+            <article class="meyve">
+                <img src="resimler/santa-maria.svg" alt="Santa Maria Armudu">
+
+                <h3>Santa Maria</h3>
+
+                <p>
+                    Sulu ve yumuşak yapılı bir armut türüdür. Erken olgunlaşan armutlar arasındadır.
+                </p>
+            </article>
+
+            <article class="meyve">
+                <img src="resimler/williams.svg" alt="Williams Armudu">
+
+                <h3>Williams</h3>
+
+                <p>
+                    Kokulu, sulu ve yumuşak etli bir armut türüdür. Olgunlaşınca sarı renk alır.
+                </p>
+            </article>
+
+        </section>
+
+        <section class="giris" id="oneriler">
+            <h2>Armut Tüketirken Dikkat Edilmesi Gerekenler</h2>
+
+            <ul style="text-align:left;">
+                <li>Yenmeden önce iyice yıkanmalıdır.</li>
+                <li>Olgunlaşması için oda sıcaklığında bekletilebilir.</li>
+                <li>Olgunlaşan armutlar buzdolabında saklanmalıdır.</li>
+                <li>Ezilmemesi için dikkatli taşınmalıdır.</li>
+                <li>Kabuğuyla yenirse daha fazla lif sağlar.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Armutları Tanıyalım | HTML ve CSS Uygulaması</p>
+    </footer>
+
+</body>
+
+</html>
